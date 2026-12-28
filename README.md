@@ -10,7 +10,7 @@ I bring 20+ years of management and financial management experience, and I build
 | Project | What it shows | Stack |
 |---|---|---|
 | [**Klinik Cahaya Medika**](https://github.com/basstian20/CahayaMedika) · [live demo](https://cahaya-medika-basstian20s-projects.vercel.app) | Landing page + admin panel, traceable from PRD to code. An illustrative case study for a fictional clinic. | Next.js, TypeScript, Supabase |
-| [**EduCentre**](https://github.com/basstian20/Educentre-Apps) | Course-centre management with four user roles, login lockout, password reset and CI. A portfolio project. | React, FastAPI, MongoDB |
+| [**EduCentre**](https://github.com/basstian20/Educentre-Apps) · [live demo](https://educentre-apps.vercel.app) | Course-centre management with four user roles, login lockout, password reset and CI. A portfolio project. | React, FastAPI, MongoDB |
 
 ## How I work
 
